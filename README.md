@@ -2,7 +2,7 @@
 
 A spam classifier for SMS messages built with TF-IDF features and classical ML models, deployed as a Streamlit web app.
 
-**Live demo:** https://sms-spam-det.streamlit.app/
+**Live demo:** https://sms--spam-detector.streamlit.app
 
 ## Overview
 
